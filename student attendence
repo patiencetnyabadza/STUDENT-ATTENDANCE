@@ -1,0 +1,8 @@
+students = ["Rutendo", "Tafadzwa", "Tinashe", "Tendai", "Tawanda", "Patience", "Nothando",]
+
+name = input("Enter student name: ")
+if name in (students):
+    print("is present!")
+else:
+    print("is absent!")
+    
